@@ -1,0 +1,266 @@
+.receipeimg{
+    width:230px;
+}
+.receipe-container{
+    display:flex;
+    flex-wrap: wrap;
+    flex-direction:row;
+    gap:30px;
+}
+.head{
+  text-align: center;
+
+  color:black;
+  padding:20px;
+}
+.buttoncontainer{
+    width: 250px;              
+    height: 50px;              
+    padding: 10px 15px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #ff6b35; 
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+    color: beige;
+  
+}
+button,
+select,
+input {
+    text-align:center;
+    align-items:center;
+    justify-content: center;
+    height: 50px;
+    font-size: 15px;
+    padding:10px;
+     border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+   
+}
+
+button {
+    min-width: 180px 
+   
+}
+
+select {
+    min-width: 180px 
+}
+.buttoncontainer:hover{
+    background-color:black;
+}
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    padding:30px;
+}
+
+/* Heading */
+
+.head{
+    text-align:center;
+    font-size:40px;
+    color:#2d3436;
+    margin-bottom:30px;
+    font-weight:700;
+}
+
+
+
+input[type="search"]{
+    width:350px;
+    padding:12px 18px;
+    border:2px solid #dcdde1;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+input[type="search"]:focus{
+    border-color:black;
+    box-shadow:0 0 8px rgba(255,107,53,.3);
+}
+
+
+
+button{
+    padding:12px 22px;
+    border:none;
+    border-radius:10px;
+    background:#ff6b35;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    margin-left:10px;
+}
+
+button:hover{
+    background:red;
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+
+
+.buttoncontainer{
+    padding:12px 18px;
+    border-radius:10px;
+    border:2px solid #dcdde1;
+    outline:none;
+    font-size:15px;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+
+.receipe-container{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+
+.receipe-container div{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+    text-align:center;
+    padding-bottom:20px;
+}
+
+.receipe-container div:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+
+.receipeimg{
+    width:230px;
+    height:200px;
+    object-fit:cover;
+}
+
+
+.receipe-container h3{
+    margin-top:18px;
+    font-size:20px;
+    color:#2d3436;
+}
+
+
+
+.receipe-container p{
+    color:#636e72;
+    margin:8px 0;
+    font-size:15px;
+}
+
+
+.receipe-container button{
+    margin-top:15px;
+    width:85%;
+    background:#636e72;
+}
+
+.receipe-container button:hover{
+    background:#636e72;
+}
+
+
+
+@media(max-width:768px){
+
+    input[type="search"]{
+        width:100%;
+        margin-bottom:15px;
+    }
+
+    button{
+        width:100%;
+        margin:10px 0;
+    }
+
+    .buttoncontainer{
+        width:100%;
+        margin:10px 0;
+    }
+
+}
+.recipe-details{
+    width:70%;
+    margin:40px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.detail-img{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:auto;
+    border-radius:15px;
+}
+
+.recipe-details h1{
+    text-align:center;
+    margin:20px 0;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+    margin:20px 0;
+}
+
+.info p{
+    background:#f7f7f7;
+    padding:12px;
+    border-radius:8px;
+}
+
+.ingredients li,
+.instructions li{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+.recipe-details button{
+    display:block;
+    margin:30px auto 0;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#ff6b35;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.recipe-details button:hover{
+    background:#e85b2a;
+}
